@@ -4,3 +4,10 @@
     display: flex;
     border: 5cm;
 }
+
+#Navegador{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 20px;
+}
