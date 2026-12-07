@@ -11,3 +11,13 @@
     display: flex;
     gap: 20px;
 }
+
+.contenedor{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 10px solid red;
+    padding: 10px;
+    height: 200px;
+
+}
